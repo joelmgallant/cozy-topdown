@@ -1,74 +1,54 @@
-# TopdownStarter
-![Top-down Starter Project By ForlornU](https://github.com/ForlornU/TopdownStarter/assets/101473036/5158caec-a7d6-42a1-af80-54cbdb25588b)
+# cozy-topdown
 
-2D Pixelart, TopDown, action Starter Project
-Contains all the basic ingredients you need to get started creating a game.
+A cozy, pixel-art, top-down 2D game, built in [Godot](https://godotengine.org).
 
-# This project includes:
-- 2 unique levels with different tile-sets
-- A simple but fully functional enemy
-- Talking NPC's
-- Quest tracker system
-- 'Coins' to pick up
-- 2d Lights and shadows
-- Music and sound effects
-- Custom icons
+Right now it is a playable starting point: walk around two small levels, talk to
+NPCs, pick up coins, and take on a simple quest. Everything else is ours to decide.
 
-# Good examples of:
-	- Signals
-	- Tweening
-	- Timers
+![The main floor](docs/screenshot-main-floor.png)
 
-# On the more technical side:
-- 25 different unique Scripts (.gd)
-- Finite state machines on both player and enemies
-- Inheritance across similar classes like states and units (player and enemy)
+## Start here
 
-# Screenshots
-![Screenshot](https://github.com/ForlornU/Images/blob/6c532d99b4435ffb452bdde33de46a07755d6f64/QuestUpdate.png)
+- **New to Godot or GitHub?** Read [GETTING_STARTED.md](GETTING_STARTED.md). It walks
+  through installing everything and making your first five changes. No coding needed.
+- **Want to learn more?** [LEARNING.md](LEARNING.md) lists the best free tutorials.
 
-![Screenshot](https://github.com/ForlornU/Images/blob/5aa19b63af0e5c04387c91e10b24adf1ae322eef/GameplayPic.png)
+## Requirements
 
-![Screenshot](https://github.com/ForlornU/Images/blob/6402e2b16b4515ed8c3ad3dccde223aca574fdc0/basementPic.png)
+- **Godot 4.7.x** (standard version, not .NET). Both of us should stay on the same
+  version, so Godot doesn't rewrite files back and forth between versions.
 
-![Screenshot](https://github.com/ForlornU/Images/blob/6402e2b16b4515ed8c3ad3dccde223aca574fdc0/basement02pic.png)
+## Controls
 
-Created by ForlornU
+| Key | Action |
+|---|---|
+| WASD | Move |
+| Space | Dash |
+| Left mouse | Punch |
+| Right mouse | Spinning kick |
 
-## Getting Started
+## What's in the project
 
-To get started with this project, follow these steps:
+| Folder | What lives there |
+|---|---|
+| `Art/` | Tilesets, fonts, icons, music (`Art/Audio`), and sound effects |
+| `Scenes/Levels/` | The two levels: `MainFloor` (where the game starts) and `Basement01` |
+| `Scenes/Player/` | The player character, its animation frames, and its scripts |
+| `Scenes/NPC's/` | Characters. `Npc_OfficeWorker` talks. `Enemy` is kept for reference but isn't placed in any level |
+| `Scenes/Interactables/` | Coins, level exits, area blockers |
+| `Scripts/` | Shared code: game manager, audio, quests, and the state machine |
 
-1. Clone the repository to your local machine.
-2. Open the project with Godot 4.2 or later
-3. Play the included levels, explore the different scripts
-4. Continue working on the project and change things as you go
-	/ Import snippets or parts into your own projects
+## Credits
 
-## Videos
-I am also creating a series of videos to walk you though the different parts of this project as well as a written guide
+This project started from **[TopdownStarter](https://github.com/ForlornU/TopdownStarter)
+v1.5 by ForlornU** (MIT License). ForlornU's walkthrough videos explain how it is put
+together. They're linked in [LEARNING.md](LEARNING.md).
 
-- Brief overview: 
-	- https://youtu.be/eD9dirVaffA
-- Finite State Machine:
-	- https://youtu.be/i0Y6anqiJ-g
+Changes since then: upgraded to Godot 4.7, enemies removed from the levels, and new docs.
 
-### Updates
- - Update 1.3 & 1.4 - Quests, combat and animations
- 	- https://youtu.be/mayNWb_DpJ8
- - Update 1.5
-	 - https://youtu.be/ngunoALFEII
+- m3x6 font by Daniel Linssen: <https://managore.itch.io/m3x6>
 
-## Links
-Godot Asset Library Link:
-https://godotengine.org/asset-library/asset/2397
+## License
 
-My other Godot starter project:
-https://github.com/ForlornU/Fishy-example-game/tree/main
-
-Consider making me work faster with a coffee:
-https://www.buymeacoffee.com/forlornu
-
-## Attribution
-m3x6 font was created by Daniel Linssen
-https://managore.itch.io/m3x6
+MIT. See [LICENSE](LICENSE). The original copyright notice from ForlornU stays in place
+as the license requires.
